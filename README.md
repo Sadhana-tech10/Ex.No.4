@@ -1,4 +1,4 @@
-# EX.No.4 – Generate and Evaluate Different Prompt Engineering Patterns
+# EX.No.4 - Generate the Prompt and evaluate that for following prompt patterns - Zero-shot Prompting.• Few-shot Prompting - Chain of Thought - Persona Pattern - Reverse Prompting - Graph Prompting - Active Prompting
 
 ## Name: Sadhana R
 ## Register Number: 212225240129
