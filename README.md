@@ -63,7 +63,7 @@ The system works through the following components:
 
 Thus, IoT-based manufacturing automation helps industries improve productivity and manage equipment efficiently.
 
-### Gemini Output (Sample)
+### Gemini Output
 
 An IoT-Based Manufacturing Automation System uses connected sensors and intelligent controllers to automate industrial operations.
 
@@ -113,7 +113,7 @@ Now provide similar machine condition and system action examples for an IoT-Base
 
 These examples show how an IoT-based system can identify unusual machine conditions and support timely maintenance activities.
 
-### Gemini Output (Sample)
+### Gemini Output 
 
 | Machine Condition | Detection Method | Recommended Action |
 |---|---|---|
@@ -176,7 +176,7 @@ The system monitors power consumption and identifies opportunities to reduce unn
 
 These stages help manufacturing industries improve production efficiency, reduce downtime, and manage resources effectively.
 
-### Gemini Output (Sample)
+### Gemini Output 
 
 An IoT-Based Manufacturing Automation System follows a sequence of operations to improve industrial productivity.
 
@@ -233,7 +233,7 @@ Energy monitoring helps identify unnecessary power consumption and improve energ
 
 As an Industrial IoT Engineer, I recommend combining sensors, controllers, and monitoring software to create an efficient manufacturing environment.
 
-### Gemini Output (Sample)
+### Gemini Output 
 
 As an Industrial IoT Engineer, I would design a smart manufacturing system that connects industrial machines through IoT technology.
 
@@ -292,7 +292,7 @@ Include the following sections:
 
 Use simple technical English, clear headings, and bullet points. Explain how these components work together to reduce machine downtime and improve industrial productivity."
 
-### Gemini Output (Sample)
+### Gemini Output 
 
 ### Generated Prompt
 
@@ -358,7 +358,7 @@ flowchart TD
 7. Predictive Maintenance supports timely maintenance.
 8. Energy Optimization reduces unnecessary power consumption.
 
-### Gemini Output (Sample)
+### Gemini Output 
 
 ### Manufacturing Automation System Graph
 
@@ -406,7 +406,7 @@ To design a suitable IoT-Based Manufacturing Automation System, I need the follo
 
 After receiving these details, I can prepare a suitable system design based on the company's requirements.
 
-### Gemini Output (Sample)
+### Gemini Output 
 
 Before developing the manufacturing automation solution, I would like to understand the company's requirements through the following questions:
 
